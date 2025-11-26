@@ -1,0 +1,12 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/menuStyle.uss?fileID=7433441132597879392&amp;guid=84065d6c648edc10a880e14bd80cbff7&amp;type=3#menuStyle" />
+    <ui:VisualElement name="Body" style="flex-grow: 1; background-color: rgb(250, 244, 244);">
+        <ui:VisualElement style="flex-grow: 1; align-items: center; justify-content: space-evenly;">
+            <ui:Button text="HELLO REQUEST" name="HelloBtn" />
+            <ui:Button text="JSON REQUEST&#10;" name="JsonBtn" />
+        </ui:VisualElement>
+        <ui:VisualElement style="flex-grow: 1;">
+            <ui:Label text="Label" name="Debug" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
