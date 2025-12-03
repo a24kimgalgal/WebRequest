@@ -8,7 +8,7 @@ public class MenuController : MonoBehaviour
     private VisualElement _rootElement;
 
     [SerializeField] private NetworkManager networkManager;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
     void Start()
     {
         _rootElement = menuUI.rootVisualElement;
@@ -32,11 +32,19 @@ public class MenuController : MonoBehaviour
 
         JsonBtn.clicked += () => {
             Debug.Log("JsonBtn Button Clicked");
-            debug.text = "JsonBtn Button Clicked";
+            debug.text = "Cargando datos de usuario..."; 
+
+            networkManager.GetUserData(
+                onSuccess: (userData) => {
+                    debug.text = $"Usuari rebut:\nNom: {userData.name}\nEdat: {userData.age}";
+                },
+                onError: (errorText) => {
+                    debug.text = $"Error JSON: {errorText}";
+                }
+            );
         };
     }
 
-    // Update is called once per frame
     void Update()
     {
         
